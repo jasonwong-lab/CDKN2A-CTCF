@@ -1,7 +1,3 @@
-# Hi-C and AlphaGenome
-
-Add these folders next to the existing ones. Do not replace `Figure_3/` or `README.md`. `Figure_3/` on this repository is the CTCF read-count script.
-
 ## Figure 3A, 3B, S5, S6
 
 Open `Figure_3_S5_S6/CDKN2B_prediction_v2.ipynb` in Google Colab and run the cells from the top. The notebook asks for the AlphaGenome API key. It writes `figure_3A.pdf`, `figure_3B.pdf`, `figure_S5.pdf` and `figure_S6.pdf`.
